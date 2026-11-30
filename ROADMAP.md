@@ -9,9 +9,9 @@
 | Geometry                | Placeholder rooms built from the spec (12 rooms, doorways, steps)         |
 | First-person controls   | WASD, mouse look, jump, sprint, Rapier collisions                         |
 | Multiplayer presence    | Capsule avatars with name tags, pose sync at 15 Hz                        |
-| Sit / stand             | Server decides who sits where                                             |
-| Voice (LiveKit)         | Optional, off until `LIVEKIT_*` env vars are set                          |
-| Tea cups                | Pick up / put down only. No drinking yet                                  |
+| Sit / stand             | Server decides who sits where; the avatar doesn't move onto the seat yet  |
+| Voice (LiveKit)         | Spatial voice, off until `LIVEKIT_*` env vars are set                     |
+| Tea cups                | Server tracks who holds which cup; the cup doesn't move yet               |
 | Real 3D assets          | Not started, see `source/ASSETS-PLAN.md`                                  |
 
 ## Next: drinking tea together
@@ -32,8 +32,8 @@ Not in this step: spilling, different teas, holding more than one thing, saving 
 
 ## After that
 
-1. Real geometry: build the room in Blender from the floor plan, export `exports/web/teahouse.glb`, swap `<StubRoom>` for a glTF loader
-2. Ready Player Me avatars instead of capsules (the join screen already asks for the URL)
-3. Upgrade Colyseus 0.16 → 0.18 (0.16 still depends on nanoid 2)
+1. Show what the server already knows: snap a seated avatar onto its seat, put a held cup in the player's hand
+2. Real geometry: build the room in Blender from the floor plan, export `exports/web/teahouse.glb`, swap `<StubRoom>` for a glTF loader
+3. Ready Player Me avatars instead of capsules (the join screen already asks for the URL)
 4. Split the client bundle (three.js, Rapier and LiveKit are all in one 3.9 MB chunk)
 5. Second runtime (Spatial.io) to check that the spec really is portable
