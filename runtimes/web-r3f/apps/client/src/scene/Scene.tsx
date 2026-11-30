@@ -10,6 +10,7 @@ import { SitPoints } from "./SitPoints.js";
 import { Interactables } from "./Interactables.js";
 import { LocalPlayer } from "../player/LocalPlayer.js";
 import { RemotePlayers } from "../player/RemotePlayers.js";
+import { SpatialAudio } from "./SpatialAudio.js";
 
 export function Scene() {
   return (
@@ -19,6 +20,7 @@ export function Scene() {
 
       <Environment preset="warehouse" environmentIntensity={0.35} />
       <SpecLights spec={room} />
+      <SpatialAudio />
 
       <Physics gravity={[0, -9.81, 0]} timeStep={1 / 60}>
         <StubRoom spec={room} />
