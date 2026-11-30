@@ -1,0 +1,10 @@
+**/node_modules
+**/dist
+.git
+exports
+source
+runtimes/hubs
+runtimes/spatial
+runtimes/vrchat-unity
+**/.env
+**/.env.*
