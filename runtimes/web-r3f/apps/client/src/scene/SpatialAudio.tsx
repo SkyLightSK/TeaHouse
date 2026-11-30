@@ -1,4 +1,3 @@
-import { useMemo } from "react";
 import { useFrame } from "@react-three/fiber";
 import * as THREE from "three";
 import { updateSpatialPositions } from "../net/livekit.js";
@@ -8,11 +7,12 @@ import { useAppStore } from "../store.js";
 // Player positions are at the feet; voices should come from the head.
 const HEAD_HEIGHT = 1.55;
 
+// Reused every frame instead of allocating new ones.
+const forward = new THREE.Vector3();
+const speakers = new Map<string, Vec3>();
+
 /** Keeps the voice panners in sync with where everyone is standing. */
 export function SpatialAudio() {
-  const forward = useMemo(() => new THREE.Vector3(), []);
-  const speakers = useMemo(() => new Map<string, Vec3>(), []);
-
   useFrame(({ camera }) => {
     const { voiceConnected, players, mySessionId } = useAppStore.getState();
     if (!voiceConnected) return;

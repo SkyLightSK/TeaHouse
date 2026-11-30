@@ -49,8 +49,9 @@ const KIND_FLOOR_COLOR: Record<string, string> = {
  * code change needed.
  */
 export function StubRoom({ spec }: Props) {
-  const screenTex = useTexture(carvedScreenUrl);
-  screenTex.colorSpace = THREE.SRGBColorSpace;
+  const screenTex = useTexture(carvedScreenUrl, (texture) => {
+    texture.colorSpace = THREE.SRGBColorSpace;
+  });
 
   // Fallback to single-room behavior when no rooms[] are defined.
   if (!spec.rooms || spec.rooms.length === 0) {
@@ -185,42 +186,6 @@ function RoomGeometry({
     }
     return results;
   }, [room, doorways, allRooms]);
-
-  const floorCutouts = useMemo(
-    () => stairwellData.map((s) => s.cutout),
-    [stairwellData],
-  );
-
-  const floorSegments = useMemo(() => {
-    if (floorCutouts.length === 0) {
-      return [{ px: cx, pz: cz, sw: w, sd: d }];
-    }
-    const segs: { px: number; pz: number; sw: number; sd: number }[] = [];
-    for (const cut of floorCutouts) {
-      const cutLeft = cut.cx - cut.w / 2;
-      const cutRight = cut.cx + cut.w / 2;
-      const cutTop = cut.cz - cut.d / 2;
-      const cutBot = cut.cz + cut.d / 2;
-      const roomLeft = cx - w / 2;
-      const roomRight = cx + w / 2;
-      const roomTop = cz - d / 2;
-      const roomBot = cz + d / 2;
-      const leftW = cutLeft - roomLeft;
-      if (leftW > 0.01) segs.push({ px: roomLeft + leftW / 2, pz: cz, sw: leftW, sd: d });
-      const rightW = roomRight - cutRight;
-      if (rightW > 0.01) segs.push({ px: roomRight - rightW / 2, pz: cz, sw: rightW, sd: d });
-      const midLeft = Math.max(roomLeft, cutLeft);
-      const midRight = Math.min(roomRight, cutRight);
-      const midW = midRight - midLeft;
-      if (midW > 0.01) {
-        const topD = cutTop - roomTop;
-        if (topD > 0.01) segs.push({ px: (midLeft + midRight) / 2, pz: roomTop + topD / 2, sw: midW, sd: topD });
-        const botD = roomBot - cutBot;
-        if (botD > 0.01) segs.push({ px: (midLeft + midRight) / 2, pz: roomBot - botD / 2, sw: midW, sd: botD });
-      }
-    }
-    return segs.length > 0 ? segs : [{ px: cx, pz: cz, sw: w, sd: d }];
-  }, [cx, cz, w, d, floorCutouts]);
 
   const floorHoleGeo = useMemo(() => {
     if (stairwellData.length === 0) return null;
@@ -530,7 +495,6 @@ function DoorwaySteps({ doorway, rooms }: { doorway: Doorway; rooms: RoomDef[] }
 
   const elements: React.ReactElement[] = [];
   for (let i = 0; i < stepCount; i++) {
-    const stepTop = lower.floorY + (i + 1) * rise;
     const stepHeight = (i + 1) * rise;
     const distAlongStair = (i + 0.5) * tread;
     const x = dx + dirX * distAlongStair;

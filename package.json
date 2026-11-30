@@ -15,12 +15,23 @@
     "build": "pnpm -r --filter \"./runtimes/web-r3f/apps/*\" build",
     "typecheck": "pnpm -r --filter \"./runtimes/web-r3f/apps/*\" typecheck",
     "validate:spec": "tsx tools/validate-spec.ts spec/teahouse.room.json",
-    "export:all": "bash tools/export-all.sh"
+    "export:all": "bash tools/export-all.sh",
+    "lint": "eslint .",
+    "test": "pnpm -r --filter \"./runtimes/web-r3f/apps/*\" test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "devDependencies": {
+    "@eslint/js": "^9.39.5",
     "ajv": "^8.17.1",
     "ajv-formats": "^3.0.1",
+    "eslint": "^9.39.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
     "tsx": "^4.19.2",
-    "typescript": "^5.6.3"
-  }
+    "typescript": "^5.6.3",
+    "typescript-eslint": "^8.74.0"
+  },
+  "type": "module"
 }
