@@ -8,14 +8,7 @@ export type Vec3 = [number, number, number];
 export type ScaleUnit = "meters" | "centimeters" | "feet";
 export type UpAxis = "+Y" | "+Z";
 
-export type AssetFormat =
-  | "glb"
-  | "gltf"
-  | "fbx"
-  | "usdz"
-  | "splat"
-  | "ksplat"
-  | "ply";
+export type AssetFormat = "glb" | "gltf" | "fbx" | "usdz" | "splat" | "ksplat" | "ply";
 
 export interface AssetRef {
   src: string;
@@ -41,12 +34,7 @@ export interface SitPoint {
   roomId?: string;
 }
 
-export type InteractableKind =
-  | "pickup"
-  | "toggle"
-  | "button"
-  | "door"
-  | "pour";
+export type InteractableKind = "pickup" | "toggle" | "button" | "door" | "pour";
 
 export interface Interactable {
   id: string;

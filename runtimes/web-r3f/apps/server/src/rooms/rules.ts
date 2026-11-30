@@ -1,4 +1,10 @@
-import { Player, PropState, type PoseUpdate, type RoomSpec, type RoomState } from "@teahouse/shared";
+import {
+  Player,
+  PropState,
+  type PoseUpdate,
+  type RoomSpec,
+  type RoomState,
+} from "@teahouse/shared";
 
 interface Range {
   min: number;

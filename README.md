@@ -6,7 +6,7 @@ A 3D recreation of a real-world tea house, built as a **portable asset bundle** 
 - **Spatial.io** — fastest path, browser-based
 - **Mozilla Hubs CE** — open source, self-hosted
 - **VRChat** — best VR experience (requires VRChat client)
-- *Future: Unreal Engine, Apple Vision Pro, Godot, PlayCanvas*
+- _Future: Unreal Engine, Apple Vision Pro, Godot, PlayCanvas_
 
 ## Core principle
 
@@ -38,16 +38,16 @@ Open [http://localhost:5173](http://localhost:5173). You'll spawn in a primitive
 
 ## What's where
 
-| Folder | Purpose | Edit by hand? |
-|---|---|---|
-| [`source/`](source/) | Master Blender scenes, photo/video captures, reference images | Yes |
-| [`spec/`](spec/) | Cross-runtime room descriptor + JSON Schema | Yes |
-| [`exports/`](exports/) | Auto-generated `.glb` / `.fbx` / `.usdz` / `.ksplat` (gitignored) | No |
-| [`tools/`](tools/) | Build pipeline (Blender export, packing, validation) | Yes |
-| [`runtimes/web-r3f/`](runtimes/web-r3f/) | Custom React Three Fiber app + Colyseus server | Yes |
-| [`runtimes/spatial/`](runtimes/spatial/) | Spatial.io upload guide | Yes (docs only) |
-| [`runtimes/hubs/`](runtimes/hubs/) | Mozilla Hubs CE deployment | Yes |
-| [`runtimes/vrchat-unity/`](runtimes/vrchat-unity/) | Unity project + spec importer | Yes |
+| Folder                                             | Purpose                                                           | Edit by hand?   |
+| -------------------------------------------------- | ----------------------------------------------------------------- | --------------- |
+| [`source/`](source/)                               | Master Blender scenes, photo/video captures, reference images     | Yes             |
+| [`spec/`](spec/)                                   | Cross-runtime room descriptor + JSON Schema                       | Yes             |
+| [`exports/`](exports/)                             | Auto-generated `.glb` / `.fbx` / `.usdz` / `.ksplat` (gitignored) | No              |
+| [`tools/`](tools/)                                 | Build pipeline (Blender export, packing, validation)              | Yes             |
+| [`runtimes/web-r3f/`](runtimes/web-r3f/)           | Custom React Three Fiber app + Colyseus server                    | Yes             |
+| [`runtimes/spatial/`](runtimes/spatial/)           | Spatial.io upload guide                                           | Yes (docs only) |
+| [`runtimes/hubs/`](runtimes/hubs/)                 | Mozilla Hubs CE deployment                                        | Yes             |
+| [`runtimes/vrchat-unity/`](runtimes/vrchat-unity/) | Unity project + spec importer                                     | Yes             |
 
 ## Roadmap
 

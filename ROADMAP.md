@@ -2,17 +2,17 @@
 
 ## Where it is now
 
-| Part                        | State                                                                     |
-| --------------------------- | ------------------------------------------------------------------------- |
-| Room spec + JSON Schema     | Done. `spec/teahouse.room.json` validates against `spec/room.schema.json` |
-| Web runtime (R3F)           | Runs end to end: Vite client + Colyseus server                            |
-| Geometry                    | Placeholder rooms built from the spec (12 rooms, doorways, steps)         |
-| First-person controls       | WASD, mouse look, jump, sprint, Rapier collisions                         |
-| Multiplayer presence        | Capsule avatars with name tags, pose sync at 15 Hz                        |
-| Sit / stand                 | Server decides who sits where                                             |
-| Voice (LiveKit)             | Optional, off until `LIVEKIT_*` env vars are set                          |
-| Tea cups                    | Pick up / put down only. No drinking yet                                  |
-| Real 3D assets              | Not started, see `source/ASSETS-PLAN.md`                                  |
+| Part                    | State                                                                     |
+| ----------------------- | ------------------------------------------------------------------------- |
+| Room spec + JSON Schema | Done. `spec/teahouse.room.json` validates against `spec/room.schema.json` |
+| Web runtime (R3F)       | Runs end to end: Vite client + Colyseus server                            |
+| Geometry                | Placeholder rooms built from the spec (12 rooms, doorways, steps)         |
+| First-person controls   | WASD, mouse look, jump, sprint, Rapier collisions                         |
+| Multiplayer presence    | Capsule avatars with name tags, pose sync at 15 Hz                        |
+| Sit / stand             | Server decides who sits where                                             |
+| Voice (LiveKit)         | Optional, off until `LIVEKIT_*` env vars are set                          |
+| Tea cups                | Pick up / put down only. No drinking yet                                  |
+| Real 3D assets          | Not started, see `source/ASSETS-PLAN.md`                                  |
 
 ## Next: drinking tea together
 

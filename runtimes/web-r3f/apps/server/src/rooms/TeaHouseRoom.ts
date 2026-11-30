@@ -9,7 +9,15 @@ import {
   type VoiceTokenMessage,
 } from "@teahouse/shared";
 import { loadRoomSpec } from "../spec.js";
-import { addPlayer, applyPose, removePlayer, rulesFromSpec, sit, stand, toggleHold } from "./rules.js";
+import {
+  addPlayer,
+  applyPose,
+  removePlayer,
+  rulesFromSpec,
+  sit,
+  stand,
+  toggleHold,
+} from "./rules.js";
 
 const rules = rulesFromSpec(loadRoomSpec());
 

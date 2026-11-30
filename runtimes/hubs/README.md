@@ -51,10 +51,12 @@ Follow the [Hubs CE deployment guide](https://github.com/Hubs-Foundation/communi
 ## When to use this runtime
 
 Best when:
+
 - You want a fully self-hosted, no-third-party, open-source stack
 - You're comfortable running a VPS and DNS
 - You want Hubs' built-in goodies: media frames, drawing, file sharing, video chat
 
 Skip when:
+
 - You don't want to run servers — use Spatial.io instead
 - You need custom interactions beyond Hubs' component system — use `runtimes/web-r3f/`

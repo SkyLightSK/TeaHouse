@@ -2,12 +2,7 @@ import { useMemo } from "react";
 import * as THREE from "three";
 import { useTexture } from "@react-three/drei";
 import { RigidBody } from "@react-three/rapier";
-import type {
-  RoomSpec,
-  Room as RoomDef,
-  Doorway,
-  Vec2,
-} from "@teahouse/shared";
+import type { RoomSpec, Room as RoomDef, Doorway, Vec2 } from "@teahouse/shared";
 
 import carvedScreenUrl from "../../../../../../source/references/carved-screen-reference.png";
 
@@ -19,7 +14,7 @@ const WALL_THICK = 0.12;
 const DEFAULT_CEILING = 2.8;
 const DEFAULT_DOOR_HEIGHT = 2.0;
 const STEP_DEFAULT_RISE = 0.15;
-const STEP_DEFAULT_TREAD = 0.30;
+const STEP_DEFAULT_TREAD = 0.3;
 
 const DEFAULT_FLOOR_COLOR = "#5a3a26";
 const DEFAULT_WALL_COLOR = "#d8c2a3";
@@ -142,15 +137,15 @@ function RoomGeometry({
       const perpZ = dirX;
       const tread = dw.steps.tread ?? STEP_DEFAULT_TREAD;
       const totalRun = dw.steps.count * tread;
-      const sCxAuto = dx + dirX * totalRun / 2;
-      const sCzAuto = dz + dirZ * totalRun / 2;
+      const sCxAuto = dx + (dirX * totalRun) / 2;
+      const sCzAuto = dz + (dirZ * totalRun) / 2;
       // ── Stairwell cutout: position & size (tweak these) ──
-      const cutOffsetX = 0.67;    // shift cutout in world X (+ = east)
-      const cutOffsetZ = 0.67;    // shift cutout in world Z (+ = south)
+      const cutOffsetX = 0.67; // shift cutout in world X (+ = east)
+      const cutOffsetZ = 0.67; // shift cutout in world Z (+ = south)
       const sCx = sCxAuto + cutOffsetX;
       const sCz = sCzAuto + cutOffsetZ;
-      const halfLen = totalRun / 2 + 1.5;   // half-length along stair direction (large so SE side reaches room edge)
-      const halfWid = dw.width / 2 + 0.1;   // half-width perpendicular to stair
+      const halfLen = totalRun / 2 + 1.5; // half-length along stair direction (large so SE side reaches room edge)
+      const halfWid = dw.width / 2 + 0.1; // half-width perpendicular to stair
       // sCx, sCz = center of the staircase footprint in world coords
       // dirX, dirZ = unit vector pointing NW (up the stairs)
       // perpX, perpZ = unit vector perpendicular to stairs
@@ -168,10 +163,15 @@ function RoomGeometry({
         clamp(sCx + dirX * halfLen - perpX * halfWid, sCz + dirZ * halfLen - perpZ * halfWid),
         clamp(sCx - dirX * halfLen - perpX * halfWid, sCz - dirZ * halfLen - perpZ * halfWid),
       ];
-      let minX = Infinity, maxX = -Infinity, minZ = Infinity, maxZ = -Infinity;
+      let minX = Infinity,
+        maxX = -Infinity,
+        minZ = Infinity,
+        maxZ = -Infinity;
       for (const [hx, hz] of holeCorners) {
-        minX = Math.min(minX, hx); maxX = Math.max(maxX, hx);
-        minZ = Math.min(minZ, hz); maxZ = Math.max(maxZ, hz);
+        minX = Math.min(minX, hx);
+        maxX = Math.max(maxX, hx);
+        minZ = Math.min(minZ, hz);
+        maxZ = Math.max(maxZ, hz);
       }
       results.push({
         cutout: {
@@ -261,10 +261,7 @@ function RoomGeometry({
       {/* Walls (each segment becomes a separate cuboid + collider) */}
       {walls.map((seg, i) => (
         <RigidBody key={i} type="fixed" colliders="cuboid">
-          <mesh
-            position={[seg.cx, floorY + seg.height / 2, seg.cz]}
-            rotation={[0, seg.rotY, 0]}
-          >
+          <mesh position={[seg.cx, floorY + seg.height / 2, seg.cz]} rotation={[0, seg.rotY, 0]}>
             <boxGeometry args={[seg.length, seg.height, WALL_THICK]} />
             <primitive object={wallMat} attach="material" />
           </mesh>
@@ -377,8 +374,22 @@ function buildWallSegments(room: RoomDef, doorways: Doorway[]): WallSegment[] {
   const wallSpecs: WallSpec[] = [
     { id: "south", axis: "x", fixed: cz + halfD, from: cx - halfW, to: cx + halfW, rotY: 0 },
     { id: "north", axis: "x", fixed: cz - halfD, from: cx - halfW, to: cx + halfW, rotY: 0 },
-    { id: "west", axis: "z", fixed: cx - halfW, from: cz - halfD, to: cz + halfD, rotY: Math.PI / 2 },
-    { id: "east", axis: "z", fixed: cx + halfW, from: cz - halfD, to: cz + halfD, rotY: Math.PI / 2 },
+    {
+      id: "west",
+      axis: "z",
+      fixed: cx - halfW,
+      from: cz - halfD,
+      to: cz + halfD,
+      rotY: Math.PI / 2,
+    },
+    {
+      id: "east",
+      axis: "z",
+      fixed: cx + halfW,
+      from: cz - halfD,
+      to: cz + halfD,
+      rotY: Math.PI / 2,
+    },
   ];
 
   for (const wallSpec of wallSpecs) {
@@ -516,10 +527,7 @@ function DoorwaySteps({ doorway, rooms }: { doorway: Doorway; rooms: RoomDef[] }
   return <group>{elements}</group>;
 }
 
-function axisAlignedDirAwayFromRoom(
-  door: Doorway,
-  room: RoomDef,
-): { x: number; z: number } {
+function axisAlignedDirAwayFromRoom(door: Doorway, room: RoomDef): { x: number; z: number } {
   // The unit vector from the room center toward the doorway, snapped to ±X or ±Z.
   const [rx, rz] = room.center;
   const [dx, dz] = door.position;

@@ -22,9 +22,7 @@ export function App() {
 
   useEffect(() => {
     if (joined && voiceUrl && voiceToken) {
-      connectVoice(voiceUrl, voiceToken).catch((e) =>
-        console.warn("voice connect failed", e),
-      );
+      connectVoice(voiceUrl, voiceToken).catch((e) => console.warn("voice connect failed", e));
     }
   }, [joined, voiceUrl, voiceToken]);
 

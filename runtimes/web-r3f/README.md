@@ -12,6 +12,7 @@ pnpm dev
 ```
 
 This starts:
+
 - Vite dev server at [http://localhost:5173](http://localhost:5173) (the client)
 - Colyseus server at `ws://localhost:2567` (with a monitor at [http://localhost:2567/colyseus](http://localhost:2567/colyseus))
 

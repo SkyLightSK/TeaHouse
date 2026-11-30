@@ -40,8 +40,7 @@ export function JoinScreen({ onJoin }: Props) {
         inset: 0,
         display: "grid",
         placeItems: "center",
-        background:
-          "radial-gradient(ellipse at center, rgba(82, 50, 28, 0.4) 0%, #1a1410 70%)",
+        background: "radial-gradient(ellipse at center, rgba(82, 50, 28, 0.4) 0%, #1a1410 70%)",
         zIndex: 10,
       }}
     >
@@ -58,7 +57,15 @@ export function JoinScreen({ onJoin }: Props) {
         }}
       >
         <h1 style={{ margin: 0, fontSize: 28, fontWeight: 500 }}>The Tea House</h1>
-        <p style={{ marginTop: 8, marginBottom: 24, color: "#a89886", fontSize: 13, lineHeight: 1.5 }}>
+        <p
+          style={{
+            marginTop: 8,
+            marginBottom: 24,
+            color: "#a89886",
+            fontSize: 13,
+            lineHeight: 1.5,
+          }}
+        >
           A 3D recreation of a real place. Walk around, sit on the couch, meet your friends.
         </p>
 
@@ -135,7 +142,8 @@ export function JoinScreen({ onJoin }: Props) {
             lineHeight: 1.5,
           }}
         >
-          Controls: <b>WASD</b> move, <b>mouse</b> look, <b>space</b> jump, <b>shift</b> sprint, click sit-rings to sit, <b>esc</b> release cursor.
+          Controls: <b>WASD</b> move, <b>mouse</b> look, <b>space</b> jump, <b>shift</b> sprint,
+          click sit-rings to sit, <b>esc</b> release cursor.
         </p>
       </form>
     </div>
@@ -157,7 +165,15 @@ const inputStyle: React.CSSProperties = {
 function Field({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <label style={{ display: "block", marginBottom: 16 }}>
-      <div style={{ fontSize: 12, color: "#a89886", marginBottom: 6, textTransform: "uppercase", letterSpacing: 0.5 }}>
+      <div
+        style={{
+          fontSize: 12,
+          color: "#a89886",
+          marginBottom: 6,
+          textTransform: "uppercase",
+          letterSpacing: 0.5,
+        }}
+      >
         {label}
       </div>
       {children}

@@ -1,11 +1,7 @@
 import { useEffect, useRef } from "react";
 import { useFrame, useThree } from "@react-three/fiber";
 import { PointerLockControls } from "@react-three/drei";
-import {
-  CapsuleCollider,
-  RigidBody,
-  type RapierRigidBody,
-} from "@react-three/rapier";
+import { CapsuleCollider, RigidBody, type RapierRigidBody } from "@react-three/rapier";
 import * as THREE from "three";
 import type { RoomSpec, AnimationState } from "@teahouse/shared";
 import { useKeyboard } from "./useKeyboard.js";
@@ -79,10 +75,7 @@ export function LocalPlayer({ spec }: Props) {
       inputR /= len;
     }
 
-    moveVec
-      .copy(fwdVec)
-      .multiplyScalar(inputF)
-      .addScaledVector(rightVec, inputR);
+    moveVec.copy(fwdVec).multiplyScalar(inputF).addScaledVector(rightVec, inputR);
 
     const speed = WALK_SPEED * (k.sprint ? SPRINT_MULT : 1);
     const linvel = body.current.linvel();
@@ -109,11 +102,7 @@ export function LocalPlayer({ spec }: Props) {
     if (network && lastSent.current >= 1 / config.poseHz) {
       lastSent.current = 0;
       const moving = len > 0;
-      const animationState: AnimationState = moving
-        ? k.sprint
-          ? "running"
-          : "walking"
-        : "idle";
+      const animationState: AnimationState = moving ? (k.sprint ? "running" : "walking") : "idle";
       network.sendPose({
         position: { x: t.x, y: t.y - PLAYER_HEIGHT / 2, z: t.z },
         rotationY: camera.rotation.y,

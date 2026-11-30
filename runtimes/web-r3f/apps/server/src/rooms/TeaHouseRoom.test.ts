@@ -60,7 +60,9 @@ describe("TeaHouseRoom", () => {
     await until(() => room.state.seatOccupancy.has(SEAT));
     await room.waitForNextPatch();
 
-    const seated = [alice, bob].filter((c) => room.state.players.get(c.sessionId)?.sittingOn === SEAT);
+    const seated = [alice, bob].filter(
+      (c) => room.state.players.get(c.sessionId)?.sittingOn === SEAT,
+    );
     expect(seated).toHaveLength(1);
   });
 

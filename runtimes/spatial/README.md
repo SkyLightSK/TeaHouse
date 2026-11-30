@@ -35,11 +35,13 @@ Spatial gives you a `https://spatial.io/s/<your-id>` link. Friends visit it in a
 ## When to use this runtime
 
 Best when:
+
 - You want friends to join from any browser, any device, no install
 - You don't need custom interaction logic beyond sit / pickup / portals
 - You want the fastest path from "have a glb" to "we're meeting in the room"
 
 Skip in favor of `runtimes/web-r3f/` when you need:
+
 - Custom interactions (drawing on whiteboards, custom games, real-time data)
 - Branding / custom UI / custom landing page
 - Gaussian splat photoreal rendering

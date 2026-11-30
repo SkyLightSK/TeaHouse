@@ -11,7 +11,8 @@ export function RemotePlayers() {
   const me = useAppStore((s) => s.mySessionId);
 
   const list = useMemo(() => {
-    const out: { sessionId: string; name: string; pos: [number, number, number]; rotY: number }[] = [];
+    const out: { sessionId: string; name: string; pos: [number, number, number]; rotY: number }[] =
+      [];
     players.forEach((p) => {
       if (p.sessionId === me) return;
       out.push({
