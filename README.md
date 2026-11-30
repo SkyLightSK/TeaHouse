@@ -1,7 +1,5 @@
 # TeaHouse — Portable 3D Multiplayer Metaverse
 
-> **Current focus:** interactive tea cups — you and your friends should be able to walk in, sit down, and drink tea together. See [`GOALS.md`](GOALS.md) for the north-star context, definition of done, and what's queued next.
-
 A 3D recreation of a real-world tea house, built as a **portable asset bundle** in open formats and deployable to multiple multiplayer runtimes:
 
 - **Custom web (R3F)** — full control, browser link, no install
@@ -27,7 +25,7 @@ source/  →  spec/  →  exports/  →  runtimes/
 
 The custom R3F runtime ships with **placeholder geometry** so you can walk around a stub tea house immediately.
 
-> **Heads up:** if your project lives on a filesystem that doesn't support symlinks (exFAT, FAT32, NTFS-without-admin), `pnpm install` will fail because workspaces require symlinks. Run [`tools/setup-dev.sh`](tools/setup-dev.sh) first — it mirrors the project to `~/TeaHouse-dev/` (ext4) and you develop from there. See [`TASKS-FOR-YOU.md`](TASKS-FOR-YOU.md) § "Tier 0".
+> **Heads up:** if your project lives on a filesystem that doesn't support symlinks (exFAT, FAT32, NTFS-without-admin), `pnpm install` will fail because workspaces require symlinks. Run [`tools/setup-dev.sh`](tools/setup-dev.sh) first — it mirrors the project to `~/TeaHouse-dev/` (ext4) and you develop from there.
 
 On a Linux filesystem (or after running `setup-dev.sh`):
 
@@ -51,13 +49,9 @@ Open [http://localhost:5173](http://localhost:5173). You'll spawn in a primitive
 | [`runtimes/hubs/`](runtimes/hubs/) | Mozilla Hubs CE deployment | Yes |
 | [`runtimes/vrchat-unity/`](runtimes/vrchat-unity/) | Unity project + spec importer | Yes |
 
-## What you (the human) need to do
+## Roadmap
 
-See [`TASKS-FOR-YOU.md`](TASKS-FOR-YOU.md) for the phased checklist of tasks only you can do (physical capture, account creation, API keys, artistic decisions).
-
-## What we're building right now
-
-See [`GOALS.md`](GOALS.md). It captures the immediate goal, the definition of done, and the next features queued behind it. Update that file whenever priorities shift — it's the single source of truth for "where we are".
+See [`ROADMAP.md`](ROADMAP.md).
 
 ## How the real 3D assets get made
 
