@@ -20,9 +20,6 @@ export default defineConfig({
       ],
     },
   },
-  optimizeDeps: {
-    exclude: ["@mkkellogg/gaussian-splats-3d"],
-  },
   assetsInclude: ["**/*.glb", "**/*.gltf", "**/*.ply", "**/*.splat", "**/*.ksplat"],
   build: {
     target: "es2022",

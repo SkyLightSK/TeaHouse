@@ -9,13 +9,13 @@
     "node": ">=22"
   },
   "scripts": {
-    "validate:spec": "tsx tools/validate-spec.ts spec/teahouse.room.json",
-    "export:all": "bash tools/export-all.sh",
     "dev": "pnpm -C runtimes/web-r3f dev",
     "dev:client": "pnpm -C runtimes/web-r3f/apps/client dev",
     "dev:server": "pnpm -C runtimes/web-r3f/apps/server dev",
-    "build": "pnpm -r build",
-    "lint": "pnpm -r lint"
+    "build": "pnpm -r --filter \"./runtimes/web-r3f/apps/*\" build",
+    "typecheck": "pnpm -r --filter \"./runtimes/web-r3f/apps/*\" typecheck",
+    "validate:spec": "tsx tools/validate-spec.ts spec/teahouse.room.json",
+    "export:all": "bash tools/export-all.sh"
   },
   "devDependencies": {
     "ajv": "^8.17.1",
