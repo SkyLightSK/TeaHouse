@@ -4,7 +4,7 @@ import { useAppStore } from "../store.js";
 
 /**
  * Renders every remote player as a simple capsule + nameplate placeholder.
- * Replaced by Ready Player Me GLB loader once the user supplies avatar URLs.
+ * To be replaced by a Ready Player Me GLB loader; the avatar URL is already collected on the join screen.
  */
 export function RemotePlayers() {
   const players = useAppStore((s) => s.players);

@@ -28,7 +28,7 @@ The building has **three floor levels** because of the recessed corridor:
 | **Recessed corridor** | **−0.30** | corridor (the one with stairs) |
 | Upper level | **+0.15** | corridor_2, accessories_store, teabar, **tearoom** |
 
-### Step transitions (per the user's note)
+### Step transitions (from my notes)
 
 - **Spawn → corridor**: 2 steps DOWN (Δy = −0.30 m, ~0.15 m per step)
 - **Corridor → accessories_store**: 3 steps UP (Δy = +0.45 m, ~0.15 m per step)
@@ -79,7 +79,7 @@ Other rooms (toilet, books_hall, lecture_hall, accessories_store) currently have
 - [ ] Ceiling height (currently 2.8 m assumed throughout)
 - [ ] Whether `door_corridor2_to_toilet` actually has a step (it would have to, per the elevation arithmetic, since corridor_2 is at +0.15 and toilet is at 0.00)
 - [ ] Door widths (currently 0.9 m for interior, 1.2 m for room-to-room, 1.4 m for hall openings)
-- [ ] The exact location and number of stair-step indicators (currently inferred from the user's note)
+- [ ] The exact location and number of stair-step indicators (currently inferred from my notes)
 - [ ] Whether the carved screen is in the tearoom or accessories store
 
 ## How this gets used

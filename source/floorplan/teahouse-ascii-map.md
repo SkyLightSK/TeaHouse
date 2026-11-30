@@ -2,7 +2,7 @@
 
 > **Reference update (2026-11-01):** see [the panorama comparison](panorama-comparison.md) before revising this draft. Its coordinate table, doorway table, drawing, and current JSON spec disagree in places; the new photographs verify some connections but do not establish metric dimensions.
 
-> **Status:** DRAFT — needs review and corrections from the user. Once this is
+> **Status:** DRAFT — needs review and corrections. Once this is
 > agreed upon, `spec/teahouse.room.json` and the runtime layout are regenerated
 > from it. Treat this file as the single source of truth for the building's
 > topology while the real Blender model is still in progress.
@@ -91,16 +91,16 @@ by a 2 m full-height opening (`d_corr2_join`) at their shared edge (z = -5).
 * `d_diag_stairs` sits inside that gap and carries 3 rotated step boxes with
   `direction = [-0.7071, -0.7071]` (northwest).
 * Total rise: 0.45 m (from corridor y=-0.30 to accessories y=+0.15).
-* The user enters the stairs from the SE side and ascends northwest.
+* You enter the stairs from the SE side and go up to the northwest.
 
 ## Open questions / things that look wrong
 
 1. **Lecture hall:** now modeled as two rooms (`lecture_hall` north +
    `lecture_hall_entry` south) connected by D9. The north room represents the
    vestibule of the actual lecture hall building (not fully modeled).
-2. **Tearoom-to-accessories door (D6):** included as real based on the user's
-   ASCII map. Can be removed if the user says it doesn't exist.
-3. **Toilet ↔ spawn:** no direct door in v0.4 — the user's ASCII map doesn't
+2. **Tearoom-to-accessories door (D6):** included as real based on my hand-drawn
+   ASCII map. Remove it if it turns out not to exist.
+3. **Toilet ↔ spawn:** no direct door in v0.4 — my ASCII map doesn't
    show one. Toilet is reached via corridor_2_east (D2) or books_hall.
 4. **Real measurements:** every number is approximate. Refine with on-site
    tape readings.

@@ -75,3 +75,8 @@ __pycache__/
 *.pyc
 venv/
 .venv/
+
+# Google Maps / Street View imagery is third-party and can't be redistributed.
+# tools/capture-reference-tour.py downloads it locally for reference.
+source/captures/panoramas/*.jpg
+source/references/maps/*.jpg

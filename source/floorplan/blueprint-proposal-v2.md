@@ -2,14 +2,14 @@
 
 # Proposed reference blueprint — version 2
 
-Updated 2026-11-01 with the user's orientation corrections. Dimensions remain unmeasured modeling estimates from the original sketch and November 2017 panoramas. Runtime geometry has not been changed.
+Updated 2026-11-01 with orientation corrections. Dimensions remain unmeasured modeling estimates from the original sketch and November 2017 panoramas. Runtime geometry has not been changed.
 
 [![Blueprint v2: coded spaces, horizontal street stairs, open exterior zone, and corrected tearoom seating nook](blueprint-proposal-v2.png)](blueprint-proposal-v2.png)
 
 ## Changes from version 1
 
-- **TR:** the folding screen and blue sofa are now at the bottom end of the tearoom. Views 01/03 show the sofa and screen together at the end opposite the bar doorway; the user's correction establishes that this end is down on the plan. The upper shared-wall doorway to TB stays in place. The room footprint is unchanged.
-- **ST:** the street stair flight is horizontal on the drawing, with a short turning landing from LB. It rises toward OUT. The rightward direction is a provisional drawing choice; the user confirmed horizontal orientation, not left-versus-right geographic direction. Actual run, riser count, and total rise remain TBD.
+- **TR:** the folding screen and blue sofa are now at the bottom end of the tearoom. Views 01/03 show the sofa and screen together at the end opposite the bar doorway; that end is down on the plan. The upper shared-wall doorway to TB stays in place. The room footprint is unchanged.
+- **ST:** the street stair flight is horizontal on the drawing, with a short turning landing from LB. It rises toward OUT. The rightward direction is a provisional drawing choice; only the horizontal orientation is confirmed, not the left-versus-right direction. Actual run, riser count, and total rise remain TBD.
 - **OUT:** added a small open pavement/street patch without enclosing walls. The suggested ~6 × 3 m extent is a convenient modeling crop, not a measured boundary or width of the real street.
 - Every space has a stable short code. These codes refer to places; `view-01` through `view-23` still identify photographs.
 

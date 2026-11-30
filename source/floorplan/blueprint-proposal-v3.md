@@ -4,15 +4,15 @@
 
 Updated 2026-11-01: **view 19 is the outside street, code OUT**. It is not part of LH. View 17 shows the exterior entrance/top of the stair passage.
 
-**LH is a full enclosed lecture-hall entrance room**, confirmed by the user. Views 20–23 document its approach, threshold and interior. The sign above the recessed door in view 23 reads “Лекционный зал” (Lecture hall), supporting the room's identification. The lecture hall beyond the door has not been photographed in this tour.
+**LH is a full enclosed lecture-hall entrance room.** Views 20–23 document its approach, threshold and interior. The sign above the recessed door in view 23 reads “Лекционный зал” (Lecture hall), supporting the room's identification. The lecture hall beyond the door has not been photographed in this tour.
 
 | Reference | Evidence and interpretation |
 |---|---|
-| [20](../captures/panoramas/view-20.jpg) | Bookshop approach; included as context for the LH sequence, not proof of a separate room at each camera position. |
-| [21](../captures/panoramas/view-21.jpg) | Framed walk-through threshold between shelving areas; supports a distinct BK–LH opening. |
-| [22](../captures/panoramas/view-22.jpg) | Bookshelves, illuminated display cases, hanging paper lanterns and an opening back toward the shop. |
-| [23](../captures/panoramas/view-23.jpg) | Entrance-room furnishings, projecting partition/recess, and the signed lecture-hall door. |
-| [19](../captures/panoramas/view-19.jpg) | Outside street only: OUT. |
+| view-20 | Bookshop approach; included as context for the LH sequence, not proof of a separate room at each camera position. |
+| view-21 | Framed walk-through threshold between shelving areas; supports a distinct BK–LH opening. |
+| view-22 | Bookshelves, illuminated display cases, hanging paper lanterns and an opening back toward the shop. |
+| view-23 | Entrance-room furnishings, projecting partition/recess, and the signed lecture-hall door. |
+| view-19 | Outside street only: OUT. |
 
 The drawing now gives LH solid enclosing walls and the same blue fill as other photographed spaces. It includes shelving and a schematic partition/door recess. The BK–LH doorway position, partition lengths, door swing and location of the onward door remain illustrative: the panorama is not a measured plan. Shelving hides parts of the walls, so their construction and thickness are not established.
 
