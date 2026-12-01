@@ -4,8 +4,6 @@
 
 Updated 2026-11-01 with orientation corrections. Dimensions remain unmeasured modeling estimates from the original sketch and November 2017 panoramas. Runtime geometry has not been changed.
 
-[![Blueprint v2: coded spaces, horizontal street stairs, open exterior zone, and corrected tearoom seating nook](blueprint-proposal-v2.png)](blueprint-proposal-v2.png)
-
 ## Changes from version 1
 
 - **TR:** the folding screen and blue sofa are now at the bottom end of the tearoom. Views 01/03 show the sofa and screen together at the end opposite the bar doorway; that end is down on the plan. The upper shared-wall doorway to TB stays in place. The room footprint is unchanged.
@@ -19,7 +17,7 @@ The [machine-readable code register](space-codes.json) stores the same identifie
 
 | Code | Space | Suggested clear size | Reference views | Status |
 |---|---|---|---|---|
-| **TR** | Tearoom | ~3.5 × 6.5 m | 01, 03 | Photographed; seating nook orientation corrected by user |
+| **TR** | Tearoom | ~3.5 × 6.5 m | 01, 03 | Photographed; seating nook orientation corrected |
 | **TB** | Tea bar | ~3.0 × 5.0 m | 02, 04 | Photographed |
 | **PV** | Pre-bar vestibule | ~3.0 × 1.5 m | 05 | Photographed |
 | **AS** | Accessories shop | ~6.5 × 5.5 m | 06–10 | Photographed |
@@ -31,7 +29,7 @@ The [machine-readable code register](space-codes.json) stores the same identifie
 | **C2N** | Corridor 2, north arm | ~1.2 × 6.5 m | None identified | Unverified plan placeholder |
 | **C2E** | Corridor 2, east/horizontal arm | ~6.0 × 1.2 m | None identified | Unverified plan placeholder; shares elbow with C2N |
 | **U1** | Unverified central space | ~4.0 × 3.1 m diagram remainder | None identified | Function and boundaries unknown; not a confirmed room |
-| **ST** | Street stair passage and landing | ~1.2 m clear width; run/rise TBD | 15, 17 | Photographed; horizontal plan orientation supplied by user |
+| **ST** | Street stair passage and landing | ~1.2 m clear width; run/rise TBD | 15, 17 | Photographed; stairs run horizontally in plan |
 | **OUT** | Open street/pavement reference zone | ~6.0 × 3.0 m selected modeling extent | 17, 19 | Exterior photographed; crop size proposed, no enclosing walls |
 
 Useful references can now be phrased as “the TR screen,” “the AS–LC steps,” “the LB–ST landing,” or “the ST–OUT exit.” If a space later subdivides, retain its code as the parent identifier rather than silently reassigning it.
@@ -57,6 +55,4 @@ C2N, C2E, WC, and U1 are excluded from this confirmed-route schematic because th
 
 Keep the version 1 starting heights: tea rooms ~2.7 m, shops ~2.6 m, lower corridor ~2.5 m. Relative floor levels remain provisional: LB = 0, LC ~−0.30 m, AS/tea area ~+0.15 m; street elevation is unknown. No metric calibration has been performed. A 20–30% or larger revision during fitting is possible, not a calculated error bound.
 
-The main conceptual footprint remains ~26 × 12 m, excluding wall thickness, ST, and OUT. Internal room zones and their drawing coordinates otherwise follow [version 1's dimension proposal](blueprint-proposal-v1.md). Its old downward stair depiction and top-end screen placement are superseded by this version. Street stairs and outside are diagrammatic and should not be measured off the bitmap. Door swings and furniture symbols are illustrative; keep actual placement tied to reference photos.
-
-Created with the built-in image-generation tool by editing v1. The [complete edit prompt](blueprint-proposal-v2.prompt.txt) is saved. This image is a visual reference, not CAD or a construction drawing.
+The main conceptual footprint remains ~26 × 12 m, excluding wall thickness, ST, and OUT. Internal room zones and their drawing coordinates otherwise follow [version 1's dimension proposal](blueprint-proposal-v1.md). Its old downward stair depiction and top-end screen placement are superseded by this version. Street stairs and outside are diagrammatic and should not be measured off a drawing. Door swings and furniture symbols are illustrative; keep actual placement tied to reference photos.

@@ -4,8 +4,6 @@
 
 The images (`view-NN.jpg`, `terra-incognita-tearoom-2017-11.jpg`, `contact-sheet-NN.jpg`) are third-party and can't be redistributed, so they are in `.gitignore`. Only the metadata (`tour-manifest.json`, `terra-incognita-tearoom-2017-11.json`) and these notes are committed. See [Repeat or resume](#repeat-or-resume) to download the images locally.
 
-[![Proposed blueprint with estimated room dimensions](../../floorplan/blueprint-proposal-v3.png)](../../floorplan/blueprint-proposal-v3.png)
-
 [Blueprint assumptions and suggested dimensions](../../floorplan/blueprint-proposal-v3.md). LH is the enclosed lecture-hall entrance room (references 20-23); the signed door is visible in view 23. View 19 is the outside street, OUT.
 
 Contact sheets: `contact-sheet-01.jpg` (views 01–06, tearoom, tea bar, vestibule, shop), `-02` (07–12, shop and lower corridor), `-03` (13–18, entrance lobby, stairs, bookshop), `-04` (19–23, street and rear bookshop).

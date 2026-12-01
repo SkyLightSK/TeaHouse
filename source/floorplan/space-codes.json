@@ -14,7 +14,7 @@
         "view-01",
         "view-03"
       ],
-      "status": "photographed; orientation corrected by user",
+      "status": "photographed; orientation corrected",
       "measured": false
     },
     {
@@ -118,7 +118,7 @@
         "view-22",
         "view-23"
       ],
-      "status": "enclosed room confirmed by user; lecture-hall sign visible in view-23; hall beyond unseen",
+      "status": "enclosed room confirmed; lecture-hall sign visible in view-23; hall beyond unseen",
       "measured": false,
       "enclosing_walls": true
     },
@@ -174,7 +174,7 @@
         "view-15",
         "view-17"
       ],
-      "status": "photographed; horizontal orientation supplied by user; rightward drawing direction provisional",
+      "status": "photographed; horizontal orientation; rightward drawing direction provisional",
       "measured": false,
       "proposed_clear_width_m": 1.2,
       "run_m": null,
@@ -193,7 +193,7 @@
         "view-17",
         "view-19"
       ],
-      "status": "outside street confirmed by user in view-19; selected modeling extent, not a measured boundary",
+      "status": "outside street confirmed in view-19; selected modeling extent, not a measured boundary",
       "measured": false,
       "enclosing_walls": false,
       "size_meaning": "selected reference crop"

@@ -185,7 +185,7 @@
     "pano_id": "CAoSFkNJSE0wb2dLRUlDQWdJQzQzY191V0E.",
     "observed_area": "Outside street (OUT)",
     "classification": "exterior",
-    "confidence": "exterior confirmed by user; dimensions unmeasured",
+    "confidence": "exterior confirmed; dimensions unmeasured",
     "space_codes": [
       "OUT"
     ]

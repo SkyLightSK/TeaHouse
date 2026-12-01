@@ -9,8 +9,8 @@ The roadmap for replacing **stub geometry** with the **real tea house**. This do
 | **Photos** (many) | Reference for hand-modeling, photogrammetry of single objects, texture sources, AI image-to-3D inputs | `source/captures/photos/<subject>/` |
 | **Google Maps 360 photosphere** | Single-viewpoint environment map (skybox + ambient lighting + visual reference) | `source/captures/panoramas/teahouse-streetview.jpg` |
 | **Floor plan (to be made)** | Authoritative wall positions, room dimensions, doorways | `source/floorplan/teahouse.{pdf,svg,blend}` |
-| **Hunyuan 3D 2.0** (you have it) | High-quality single-prop generation from a photo | local GPU pipeline → `source/props/<name>.blend` |
-| **Tripo 3D** (you have it) | Fast single-prop generation from a photo | cloud or local → `source/props/<name>.blend` |
+| **Hunyuan 3D 2.0** | High-quality single-prop generation from a photo | local GPU pipeline → `source/props/<name>.blend` |
+| **Tripo 3D** | Fast single-prop generation from a photo | cloud or local → `source/props/<name>.blend` |
 
 ## What each input is good for (and not good for)
 

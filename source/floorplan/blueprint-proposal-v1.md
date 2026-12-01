@@ -4,8 +4,6 @@
 
 Prepared 2026-11-01 from the original plan sketch and the November 2017 panorama tour. This is a schematic modeling proposal, not a measured survey. It does not change the runtime spec.
 
-[![Proposed blueprint with approximate dimensions and unverified areas](blueprint-proposal-v1.png)](blueprint-proposal-v1.png)
-
 ## Is the rear book area the entrance to the lecture hall?
 
 Probably: views 22–23 occupy the far end of the photographed route, consistent with the original plan's label “Entrance to the Lecture Hall.” The shelving and lanterns led to the descriptive label “rear book area”; that label was not a claim that it is a separate bookstore. For this proposal, use **Rear book area / probable lecture-hall entrance**. The identity is inferred from the plan and sequence, and the lecture hall itself remains unseen. Do not invent a measured lecture-room footprint or assume the previous two-room split is confirmed.
@@ -53,7 +51,3 @@ Proposed clear-zone diagram coordinates (x right, y down, metres; these are draw
 - Street stair passage: diagrammatic extension downward from lobby, run not to scale.
 
 Solid outlines indicate a photographed space whose dimensions are still estimated. Dashed outlines indicate unverified geometry/function. Door locations, stair run angles, and wall thickness are illustrative and must be fitted later. Mirror reflections and stretched panorama bottoms must not be traced as real geometry.
-
-## Image generation
-
-The companion blueprint image is generated with the built-in image-generation tool. Its dimension table above is the authoritative proposal if generated graphic labels or proportions differ. This is an explanatory bitmap, not CAD geometry or a construction drawing. The complete image prompt is saved in `blueprint-proposal-v1.prompt.txt`.
